@@ -1,0 +1,345 @@
+.about {
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  padding-top: 8.5rem;
+  padding-bottom: 7rem;
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(34, 197, 126, 0.08), transparent 55%),
+    linear-gradient(180deg, #08130f 0%, #0b1c16 100%);
+}
+
+.about-content {
+  padding-top: 0;
+  max-width: 50rem;
+}
+
+.about-tag {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.about-tag .hello-badge {
+  gap: 0.9rem;
+  padding: 0.7rem 1.7rem 0.7rem 1.4rem;
+  font-size: 1.1rem;
+  box-shadow: 0 0 24px -6px rgba(34, 197, 126, 0.5);
+}
+
+.about-tag .hello-badge svg {
+  width: 1.4rem;
+  height: 1.4rem;
+  color: var(--green);
+}
+
+.tag-line {
+  width: 6.5rem;
+  height: 2px;
+  background: var(--green);
+}
+
+.about-title {
+  margin-top: 1.2rem;
+  font-size: clamp(2.8rem, 5.6vw, 5rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.grad {
+  background: linear-gradient(90deg, #1fd68a, #15e0b4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.about-role {
+  margin-top: 0.5rem;
+  font-size: clamp(1.4rem, 2.4vw, 2rem);
+  font-weight: 600;
+}
+
+.about-text {
+  max-width: 35rem;
+  margin-top: 1.7rem;
+  font-size: clamp(1rem, 1.35vw, 1.2rem);
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.about-text + .about-text {
+  margin-top: 1.4rem;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.3rem;
+  margin-top: 2.2rem;
+}
+
+.info-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.15rem 1.6rem;
+  border: 1.5px solid rgba(34, 197, 126, 0.28);
+  border-radius: 1.5rem;
+  background: linear-gradient(135deg, rgba(34, 197, 126, 0.16), rgba(34, 197, 126, 0.04));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.info-card:hover {
+  border-color: var(--green);
+  transform: translateY(-2px);
+}
+
+.info-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 3rem;
+  height: 3rem;
+  color: var(--green);
+}
+
+.info-icon svg {
+  width: 2.7rem;
+  height: 2.7rem;
+}
+
+.info-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.info-text strong {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.info-text small {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.btn-learn {
+  margin-top: 2.2rem;
+  padding: 1.1rem 2.2rem;
+  font-size: 1.1rem;
+}
+
+.about-visual {
+  min-height: 36rem;
+}
+
+.code-card {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 3;
+  width: min(100%, 27rem);
+  transform: translate(-50%, -50%);
+  border: 1.5px solid rgba(34, 197, 126, 0.32);
+  border-radius: 1.5rem;
+  background: linear-gradient(160deg, rgba(13, 29, 24, 0.95), rgba(8, 19, 15, 0.95));
+  box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.8), 0 0 40px -12px rgba(34, 197, 126, 0.35);
+  overflow: hidden;
+}
+
+.code-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.9rem 1.2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.code-bar .dot {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+}
+
+.dot-r { background: #ff5f57; }
+.dot-y { background: #febc2e; }
+.dot-g { background: #28c840; }
+
+.code-file {
+  margin-left: 0.8rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.code-body {
+  margin: 0;
+  padding: 1.4rem 1.4rem 1.6rem;
+  font-family: "Consolas", "Fira Code", "Courier New", monospace;
+  font-size: clamp(0.78rem, 1.05vw, 0.95rem);
+  line-height: 1.75;
+  color: #d7e6df;
+  white-space: pre;
+  overflow-x: auto;
+}
+
+.code-body .k { color: #c792ea; }
+.code-body .v { color: #82aaff; }
+.code-body .p { color: #7fdbca; }
+.code-body .s { color: #1fd68a; }
+
+.tech-chip {
+  position: absolute;
+  z-index: 4;
+  display: grid;
+  place-items: center;
+  width: 6.2rem;
+  height: 6.2rem;
+  border: 1.5px solid rgba(255, 255, 255, 0.14);
+  border-radius: 1.7rem;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03));
+  backdrop-filter: blur(6px);
+  box-shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.6);
+  color: rgba(255, 255, 255, 0.7);
+  animation: float 6s ease-in-out infinite;
+}
+
+.tech-chip svg {
+  width: 3rem;
+  height: 3rem;
+}
+
+.chip-code {
+  left: -2%;
+  top: 14%;
+}
+
+.chip-tailwind {
+  left: -6%;
+  top: 40%;
+  animation-delay: -2s;
+}
+
+.chip-laravel {
+  right: -2%;
+  top: 22%;
+  width: 5.6rem;
+  height: 5.6rem;
+  animation-delay: -4s;
+}
+
+.chip-js {
+  right: -8%;
+  top: 44%;
+  width: 5.4rem;
+  height: 5.4rem;
+  animation-delay: -1s;
+}
+
+.js-badge {
+  display: grid;
+  place-items: center;
+  width: 3.2rem;
+  height: 3.2rem;
+  border-radius: 0.35rem;
+  background: #f7df1e;
+  color: #1a1a1a;
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.scroll-mouse {
+  position: absolute;
+  left: 50%;
+  bottom: 4.2rem;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translateX(-50%);
+}
+
+.scroll-mouse .scroll-line {
+  position: static;
+  height: 2.2rem;
+  margin-top: 0.3rem;
+}
+
+.dots-corner {
+  position: absolute;
+  left: var(--pad-x);
+  bottom: 1.6rem;
+  z-index: 3;
+  width: 6rem;
+  height: 4.5rem;
+  background-image: radial-gradient(rgba(34, 197, 126, 0.85) 2.5px, transparent 2.6px);
+  background-size: 1.5rem 1.5rem;
+}
+
+@media (max-width: 1100px) {
+  .info-card {
+    gap: 1rem;
+    padding-inline: 1.1rem;
+  }
+}
+
+@media (max-width: 960px) {
+  .about {
+    grid-template-columns: 1fr;
+    padding-top: 7.5rem;
+  }
+
+  .about-visual {
+    order: -1;
+    min-height: 28rem;
+    width: min(100%, 30rem);
+  }
+
+  .chip-code { left: 0; }
+  .chip-tailwind { left: -2%; }
+  .chip-laravel { right: 0; }
+  .chip-js { right: -2%; }
+
+  .tech-chip {
+    transform: scale(0.8);
+  }
+
+  .scroll-mouse,
+  .dots-corner {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-visual {
+    min-height: 23rem;
+  }
+
+    .code-card {
+    width: 88%;
+  }
+
+  .code-body {
+    padding: 1.1rem;
+    font-size: 0.72rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-chip {
+    animation: none;
+  }
+}
